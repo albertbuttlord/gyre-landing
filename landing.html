@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GYRE — Electric Spin Scrubber | Clean the Tub Standing Up</title>
+<meta name="description" content="GYRE is a cordless electric spin scrubber with 8 heads and an extendable handle. Honest runtime numbers, 2-year warranty, ships from a US warehouse in 3–5 days. First batch: 20 units. $39.99.">
+<style>
+  :root{
+    --ink:#14201d;
+    --ink-soft:#42524d;
+    --teal:#0e7c6b;
+    --teal-dark:#0a5d51;
+    --mint:#e7f4f0;
+    --sand:#faf7f2;
+    --line:#dde5e1;
+    --accent:#e8a33d;
+    --white:#ffffff;
+    --radius:14px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:680px;margin:0 auto;padding:0 20px;}
+  h1,h2,h3{line-height:1.2;letter-spacing:-0.01em;}
+  h2{font-size:1.55rem;margin-bottom:10px;}
+  .sub{color:var(--ink-soft);font-size:1.02rem;}
+  section{padding:44px 0;}
+  .band{background:var(--sand);}
+  .band-mint{background:var(--mint);}
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);
+    border-bottom:1px solid var(--line);backdrop-filter:blur(6px);
+  }
+  .header-in{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;max-width:680px;margin:0 auto;}
+  .logo{font-weight:800;font-size:1.3rem;letter-spacing:.14em;}
+  .logo span{color:var(--teal);}
+  .header-cta{
+    background:var(--teal);color:#fff;text-decoration:none;font-weight:600;
+    padding:8px 14px;border-radius:999px;font-size:.9rem;
+  }
+
+  /* Hero */
+  .hero{padding:34px 0 40px;text-align:left;}
+  .badge{
+    display:inline-block;background:var(--accent);color:#231a05;font-weight:700;
+    font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;
+    padding:5px 10px;border-radius:999px;margin-bottom:14px;
+  }
+  .hero h1{font-size:2.15rem;margin-bottom:12px;}
+  .hero h1 em{font-style:normal;color:var(--teal);}
+  .hero .sub{margin-bottom:18px;}
+  .price-row{display:flex;align-items:baseline;gap:12px;margin-bottom:6px;}
+  .price{font-size:2rem;font-weight:800;}
+  .price-note{color:var(--ink-soft);font-size:.92rem;}
+  .cta{
+    display:block;text-align:center;background:var(--teal);color:#fff;text-decoration:none;
+    font-weight:700;font-size:1.05rem;padding:15px 20px;border-radius:var(--radius);margin:16px 0 8px;
+  }
+  .cta:active{background:var(--teal-dark);}
+  .cta-secondary{
+    display:block;text-align:center;background:transparent;color:var(--teal-dark);
+    border:2px solid var(--teal);text-decoration:none;font-weight:700;font-size:1rem;
+    padding:13px 20px;border-radius:var(--radius);margin:0 0 8px;
+  }
+  .micro{font-size:.83rem;color:var(--ink-soft);text-align:center;}
+  .trust-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;}
+  .trust-row div{
+    flex:1 1 30%;background:var(--mint);border-radius:10px;padding:10px;text-align:center;
+    font-size:.83rem;font-weight:600;color:var(--teal-dark);
+  }
+
+  /* Video placeholder */
+  .video-ph{
+    border:2px dashed #9db8b1;border-radius:var(--radius);background:#f2f7f5;
+    aspect-ratio:9/16;max-height:480px;width:100%;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:8px;color:var(--ink-soft);
+    text-align:center;padding:20px;margin:0 auto;
+  }
+  .video-ph .play{font-size:2.2rem;color:var(--teal);}
+  .video-ph p{font-size:.9rem;max-width:260px;}
+
+  /* Quotes / why */
+  .quote{
+    background:var(--white);border:1px solid var(--line);border-left:4px solid var(--teal);
+    border-radius:10px;padding:14px 16px;margin:12px 0;font-size:1rem;
+  }
+  .quote small{display:block;color:var(--ink-soft);margin-top:6px;font-size:.82rem;}
+  .pain-list{list-style:none;margin-top:14px;}
+  .pain-list li{padding:8px 0 8px 26px;position:relative;border-bottom:1px solid var(--line);}
+  .pain-list li:last-child{border-bottom:none;}
+  .pain-list li::before{content:"—";position:absolute;left:4px;color:var(--teal);font-weight:700;}
+
+  /* Box contents */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px;}
+  .grid .item{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:12px;}
+  .grid .item strong{display:block;font-size:.95rem;margin-bottom:2px;}
+  .grid .item span{font-size:.85rem;color:var(--ink-soft);}
+  .also{margin-top:14px;font-size:.95rem;color:var(--ink-soft);}
+
+  /* Specs */
+  table{width:100%;border-collapse:collapse;margin-top:14px;font-size:.95rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top;}
+  th{width:38%;color:var(--ink-soft);font-weight:600;}
+  .honest-note{
+    background:#fff8ec;border:1px solid #f0dcb4;border-radius:10px;padding:14px 16px;margin-top:16px;font-size:.93rem;
+  }
+
+  /* Warranty */
+  .warranty{text-align:center;}
+  .warranty .big{font-size:2rem;font-weight:800;color:var(--teal-dark);margin-bottom:8px;}
+  .warranty p{max-width:520px;margin:0 auto;color:var(--ink-soft);}
+
+  /* Steps */
+  .steps{list-style:none;counter-reset:step;margin-top:16px;}
+  .steps li{
+    counter-increment:step;position:relative;padding:0 0 18px 52px;
+  }
+  .steps li::before{
+    content:counter(step);position:absolute;left:0;top:0;width:36px;height:36px;
+    background:var(--teal);color:#fff;border-radius:50%;font-weight:700;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .steps strong{display:block;margin-bottom:2px;}
+  .steps span{color:var(--ink-soft);font-size:.94rem;}
+
+  /* Forms */
+  .capture{background:var(--ink);color:#fff;border-radius:var(--radius);padding:26px 22px;}
+  .capture h2{color:#fff;}
+  .capture p{color:#c8d4d0;font-size:.95rem;margin-bottom:16px;}
+  .capture form{display:flex;flex-direction:column;gap:10px;}
+  .capture input[type=email]{
+    padding:14px;border-radius:10px;border:none;font-size:1rem;width:100%;
+  }
+  .capture button{
+    padding:14px;border-radius:10px;border:none;background:var(--accent);
+    color:#231a05;font-weight:700;font-size:1rem;cursor:pointer;
+  }
+
+  /* FAQ */
+  details{border-bottom:1px solid var(--line);padding:14px 0;}
+  details summary{font-weight:700;cursor:pointer;font-size:1rem;list-style:none;}
+  details summary::-webkit-details-marker{display:none;}
+  details summary::after{content:"+";float:right;color:var(--teal);font-weight:800;}
+  details[open ] summary::after{content:"–";}
+  details p{color:var(--ink-soft);font-size:.95rem;margin-top:8px;}
+
+  footer{padding:28px 0 40px;color:var(--ink-soft);font-size:.83rem;text-align:center;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <div class="logo">GYRE<span>.</span></div>
+    <a class="header-cta" href="#preorder">$39.99 — Pre-order</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <span class="badge">First batch — only 20 units</span>
+    <h1>Clean the tub <em>standing up.</em></h1>
+    <p class="sub">GYRE is a cordless electric spin scrubber with an extendable handle and 8 brush heads. It does the scrubbing your knees and back have been doing — on grout, tubs, shower glass, and stovetops.</p>
+
+    <!-- PLACEHOLDER: hero demo video (supplier-footage edit, 9:16) goes here -->
+    <div class="video-ph" aria-label="Demo video placeholder">
+      <div class="play">▶</div>
+      <p><strong>Demo video placeholder</strong><br>Before/after grout transformation edit goes here.</p>
+    </div>
+
+    <div class="price-row">
+      <div class="price">$39.99</div>
+      <div class="price-note">Free US shipping · 2-year warranty included</div>
+    </div>
+
+    <!-- PRE-ORDER BUTTON: replace the href below with the live Stripe Payment Link when the test goes live -->
+    <a class="cta" id="preorder" href="https://buy.stripe.com/test_dRmbJ34I65oydZU1BX6Ri00">Pre-order — First Batch (20 units)</a>
+    <p class="micro">Pre-orders are capped at 20 so we can stand behind every single one. When they're gone, the next batch opens after this one ships.</p>
+
+    <div class="trust-row">
+      <div>2-year warranty</div>
+      <div>Ships from US warehouse</div>
+      <div>Arrives in 3–5 days</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY / BUYER LANGUAGE -->
+<section class="band">
+  <div class="wrap">
+    <h2>Why people buy these</h2>
+    <p class="sub">Not the motor. Not the specs. This:</p>
+    <div class="quote">"It's a great product especially if you've got back pain. I can easily clean the tub now and the walls."<small>— Verified buyer of a leading spin scrubber</small></div>
+    <div class="quote">"I'm able to save myself from bending over and my arms don't get tired after using this."<small>— Verified buyer review</small></div>
+    <div class="quote">"My entire bathroom was cleaned top to bottom on a single charge."<small>— Verified buyer review</small></div>
+    <ul class="pain-list">
+      <li>Grout lines that stay dark no matter how hard you scrub by hand</li>
+      <li>The tub ring you clean on your knees, again</li>
+      <li>Shower glass that never quite comes clear with a sponge</li>
+      <li>Cleaning time cut roughly in half — the brush does the arm work</li>
+    </ul>
+  </div>
+</section>
+
+<!-- WHAT'S IN THE BOX -->
+<section>
+  <div class="wrap">
+    <h2>What's in the box</h2>
+    <p class="sub">One scrubber, an extendable handle, and 8 heads — one for basically every surface in the bathroom and kitchen.</p>
+    <div class="grid">
+      <div class="item"><strong>Large flat brush</strong><span>Tile floors, shower walls, big flat areas</span></div>
+      <div class="item"><strong>Small flat brush</strong><span>Stovetops, sinks, countertops</span></div>
+      <div class="item"><strong>Dome brush</strong><span>Tubs and curved surfaces</span></div>
+      <div class="item"><strong>Corner brush</strong><span>Grout lines, corners, around faucets</span></div>
+      <div class="item"><strong>Crevice brush</strong><span>Shower door tracks, edges, tight gaps</span></div>
+      <div class="item"><strong>Sponge pad</strong><span>Shower glass and mirrors</span></div>
+      <div class="item"><strong>Scouring pad</strong><span>Stuck-on grime and soap scum</span></div>
+      <div class="item"><strong>Polishing pad</strong><span>Final shine on glass and fixtures</span></div>
+    </div>
+    <p class="also">Also in the box: the scrubber unit, the extendable handle (use it short for sinks, extended for tubs and floors), and a USB charging cable. Heads twist on and lock with a click.</p>
+  </div>
+</section>
+
+<!-- HONEST SPECS -->
+<section class="band">
+  <div class="wrap">
+    <h2>The specs, honestly</h2>
+    <p class="sub">This category is known for padded numbers. Here are ours, the way we'd want them told to us.</p>
+    <table>
+      <tr><th>Runtime</th><td>Up to ~60 minutes on low speed with a light touch. Around 25–35 minutes on high speed, working hard. Enough for a whole bathroom on one charge — that's the number that matters.</td></tr>
+      <tr><th>Speeds</th><td>2 speeds. Start low (less splatter), go high for grout and stuck-on grime.</td></tr>
+      <tr><th>Waterproof</th><td>IPX7 — the unit is fully waterproof. Rinse it under the tap when you're done.</td></tr>
+      <tr><th>Handle</th><td>Extendable. Clean the tub and shower floor standing up; shorten it for sinks and stovetops.</td></tr>
+      <tr><th>Charging</th><td>USB cable included. Charge it like a phone.</td></tr>
+      <tr><th>Weight</th><td>About 2.5 lb for the full kit — light enough to use overhead on shower walls.</td></tr>
+    </table>
+    <div class="honest-note"><strong>About the "90-minute" claims you've seen elsewhere:</strong> those numbers come from running the brush in the air with no load. The moment a brush touches grout, the real number drops. We publish the range you'll actually get, because a scrubber that "dies early" is the #1 complaint in this category — and most of the time it was never a 90-minute battery to begin with.</div>
+  </div>
+</section>
+
+<!-- WARRANTY -->
+<section class="band-mint warranty">
+  <div class="wrap">
+    <div class="big">2-year warranty. In writing.</div>
+    <p>The two things that actually go wrong with these — the motor giving up and the battery refusing to charge — are both covered for a full 2 years. If either happens, we replace the unit. Almost nobody in this category will put that in writing. We just did.</p>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+  <div class="wrap">
+    <h2>How the first batch works</h2>
+    <ol class="steps">
+      <li><strong>Pre-order one of the 20</strong><span>Reserve yours below. The batch is capped at 20 units — small on purpose, so every order gets personal attention if anything goes wrong.</span></li>
+      <li><strong>It ships from a US warehouse</strong><span>No overseas wait. Your scrubber leaves a warehouse here in the US and arrives in 3–5 business days, with tracking by email.</span></li>
+      <li><strong>Clean standing up</strong><span>Charge it, click on a head, spray your usual cleaner, and let the brush do the work. Press light — the brush does the scrubbing, not your arm.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- EMAIL CAPTURE -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="capture">
+      <h2>Not ready? Get the next batch alert.</h2>
+      <p>First batches sell out. Leave your email and we'll tell you the moment batch two opens — plus first-batch results, honestly reported.</p>
+      <!-- EMAIL CAPTURE — WIRED 2026-11-28: FormSubmit (free, no account) forwards each signup to the founder's inbox.
+           ONE-TIME ACTIVATION: the first submission triggers an activation email to that inbox — click its link once,
+           then all later signups arrive automatically. After activation, swap the raw email in the action below for
+           the random alias string FormSubmit provides, so the address stays out of the page source. -->
+      <form action="https://formsubmit.co/operationsmeridian10@gmail.com" method="post">
+        <input type="hidden" name="_subject" value="GYRE — new waitlist signup">
+        <input type="hidden" name="_template" value="table">
+        <input type="email" name="email" placeholder="your@email.com" required>
+        <button type="submit">Notify me</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="band">
+  <div class="wrap">
+    <h2>Straight answers</h2>
+    <p class="sub">These are the real complaints from buyers of other spin scrubbers — hundreds of them. Here's how each one lands with GYRE.</p>
+
+    <details>
+      <summary>"These things die after a few uses."</summary>
+      <p>That's the single most common complaint in this category — over 400 reviewers said it about the best-selling model. It's a quality problem, not a category problem, and it's exactly why GYRE carries a 2-year warranty on the motor and battery. If yours dies early, we replace it. And the first batch is capped at 20 units so we hear about any problem fast, from a small group we can actually take care of.</p>
+    </details>
+
+    <details>
+      <summary>"The battery stopped charging after a month."</summary>
+      <p>The second most common complaint in the category — and also covered by the 2-year warranty, in full. If the battery won't hold a charge within 2 years, the unit gets replaced. One tip that helps any lithium battery: don't store it completely flat; leave it partly charged between deep cleans.</p>
+    </details>
+
+    <details>
+      <summary>"How long does the battery actually last?"</summary>
+      <p>Up to ~60 minutes on low speed with light pressure; roughly 25–35 minutes on high speed under load. Buyers of other models report finishing an entire bathroom on one charge, and that's the realistic expectation here too. What we won't do is print "90 minutes" — that's a no-load lab number nobody gets in a real bathroom.</p>
+    </details>
+
+    <details>
+      <summary>"It stalls when I press down. Is it broken?"</summary>
+      <p>Probably not. Every scrubber in this class stalls if you lean on it — the motor is built for speed, not body weight. The fix is technique: press light and let the brush do the work. It feels wrong for the first minute, then the grout starts coming clean and it makes sense. Most "weak motor" reviews are really "pressed too hard" reviews.</p>
+    </details>
+
+    <details>
+      <summary>"Do I still need cleaning spray?"</summary>
+      <p>Yes. GYRE replaces your arm, not your cleaner. Spray your usual bathroom or all-purpose cleaner, let it sit a minute, then scrub. The brush won't dissolve years of hard-water scale on its own — no brush will — but it does the scrubbing part better and faster than your hand.</p>
+    </details>
+
+    <details>
+      <summary>"Will it spray suds all over the bathroom?"</summary>
+      <p>It can, on high speed with a soapy surface — that's true of every model in this category. Start on low, keep the head flat against the surface, and it stays contained. The extendable handle also keeps you out of the splash zone.</p>
+    </details>
+
+    <details>
+      <summary>"Do the brush heads fall off while you use it?"</summary>
+      <p>Another real complaint about other models. GYRE's heads twist on and lock — push and turn until you feel the click. If a head ever works loose in normal use, that's a defect, and the warranty covers it.</p>
+    </details>
+
+    <details>
+      <summary>"What if I change my mind?"</summary>
+      <p>Return it within 30 days, unused and in the box, for a refund. Separately, defects are covered free for 2 years under the warranty — that's the promise that matters for a motorized tool, and it's the one most sellers in this category won't make.</p>
+    </details>
+
+    <details>
+      <summary>"How fast is shipping, really?"</summary>
+      <p>Orders ship from a warehouse in the US and arrive in 3–5 business days, with tracking emailed to you. No 3-week overseas wait.</p>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    GYRE — First batch pre-orders are capped at 20 units. Ships from the US. 2-year warranty on every unit.<br>
+    Questions? Reply to your order email and a person will answer.
+  </div>
+</footer>
+
+</body>
+</html>
